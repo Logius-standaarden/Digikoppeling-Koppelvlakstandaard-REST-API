@@ -66,9 +66,7 @@ De bovengenoemde functionaliteit is vastgelegd in FSC Core en de extensies Loggi
 De bovengenoemde functionaliteit is vastgelegd in FSC Core en de extensie Logging. Core beschrijft het koppelen,aanbieden en ontdekken van API's en de extensie Logging beschrijft hoe logregels weggeschreven moeten worden.
 
 Voor gevallen waarbij organisaties gebruik willen maken van delegatiefunctionaliteit van FSC, maar zelf niet over FSC-infrastructuur beschikken, is de FSC Signing Service extensie beschikbaar.
-Via een signing service accepteren zij een FSC-contract na inloggen met een vertrouwde authenticatiedienst, zoals eHerkenning of eIDAS. De signing service ondertekent het contract namens hen. De delegator wordt dan geïdentificeerd met het identificatienummer dat de authenticatiedienst levert, zoals beschreven in de extensie. Het gebruik van deze extensie is **optioneel**: een aanbieder mag eisen dat delegators FSC Core met een eigen FSC Manager gebruiken.
-
-Deze extensie is in leven geroepen om organisaties een transitieperiode te geven: vooral voor kleinere teams die niet de nodige infra en DevOps kennis in huis hebben om eigen componenten te kunnen draaien. Het doel is uiteindelijk wel om iedereen binnen de Nederlandse overheid wel zover te krijgen. Dan zal deze extensie ook overbodig zijn.
+Via een signing service accepteren zij een FSC-contract na inloggen met een vertrouwde authenticatiedienst, zoals eHerkenning of eIDAS. De signing service ondertekent het contract namens hen. De delegator wordt dan geïdentificeerd met het identificatienummer (van de organisatie) dat de authenticatiedienst levert, zoals beschreven in de extensie. Het gebruik van deze extensie is **optioneel**: een dienstaanbieder is niet verplicht contracten te accepteren waarin een delegator gebruikmaakt van een signing service.
 
 
 #### Vertrouwelijkheid
