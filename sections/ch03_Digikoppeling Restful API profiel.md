@@ -68,7 +68,6 @@ De bovengenoemde functionaliteit is vastgelegd in FSC Core en de extensie Loggin
 Voor gevallen waarbij organisaties gebruik willen maken van delegatiefunctionaliteit van FSC, maar zelf niet over FSC-infrastructuur beschikken, is de FSC Signing Service extensie beschikbaar.
 Via een signing service accepteren zij een FSC-contract na inloggen met een vertrouwde authenticatiedienst, zoals eHerkenning of eIDAS. De signing service ondertekent het contract namens hen. De delegator wordt dan geïdentificeerd met het identificatienummer (van de organisatie) dat de authenticatiedienst levert, zoals beschreven in de extensie. Het gebruik van deze extensie is **optioneel**: een dienstaanbieder is niet verplicht contracten te accepteren waarin een delegator gebruikmaakt van een signing service.
 
-
 #### Vertrouwelijkheid
 
 FSC spreekt over een Trust Anchor die door een Group moet worden gekozen. De Trust Anchor is binnen de context van X.509 certificaten de certificate authority (CA) waaruit het vertrouwen wordt afgeleid.
