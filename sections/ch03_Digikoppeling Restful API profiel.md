@@ -39,7 +39,7 @@ Digikoppeling maakt gebruik van het OIN (Organisatie Identificatie Nummer) voor 
 
 Gebruik van de [FSC-standaard](https://fsc-standaard.nl/) binnen het Digikoppeling REST API profiel is verplicht  <sup>[1](#f1)</sup>,  <sup>[2](#f2)</sup>
 
-De FSC standaard bestaat uit het hoofddocument [[[FSC-Core]]] en een extensie genaamd [[[FSC-Logging]]].
+De verplichte onderdelen van de FSC-standaard zijn het hoofddocument [[[FSC-Core]]] en de extensie [[[FSC-Logging]]].
 Het is verplicht Core en Logging beide te gebruiken.
 
 <span id="f1"></span><sup>1</sup>: *De verplichting valt onder het pas-toe-of-leg-uit beginsel van het Forum Standaardisatie zoals dat geldt voor de Digikoppeling REST-API Koppelvlakstandaard.*
@@ -62,6 +62,9 @@ De bovengenoemde functionaliteit is vastgelegd in FSC Core en de extensie Loggin
 
 * [[[FSC-Core]]]
 * [[[FSC-Logging]]]
+
+Voor gevallen waarbij organisaties gebruik willen maken van delegatiefunctionaliteit van FSC, maar zelf niet over FSC-infrastructuur beschikken, is de FSC Signing Service extensie beschikbaar.
+Via een signing service accepteren, weigeren of trekken zij een FSC-contract in na inloggen met een vertrouwde authenticatiedienst, zoals eHerkenning of eIDAS. De signing service ondertekent het contract namens hen. De delegator wordt dan geïdentificeerd met het identificatienummer (van de organisatie) dat de authenticatiedienst levert, zoals beschreven in de extensie. Het gebruik van deze extensie is **optioneel**: een dienstaanbieder is niet verplicht om verzoeken te beoordelen waarin een delegator gebruikmaakt van een signing service.
 
 #### Vertrouwelijkheid
 
