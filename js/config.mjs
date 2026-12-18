@@ -57,5 +57,6 @@ loadRespecWithConfiguration({
       publisher: "Logius",
       status: "wv",
     },
+  },
   postProcess: [ generateMermaidFigures ]
 });
