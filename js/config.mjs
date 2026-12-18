@@ -27,5 +27,14 @@ loadRespecWithConfiguration({
   shortName: "restapi",
   specStatus: "WV",
   specType: "ST",
+  localBiblio: {
+    "FSC-Core": {
+      href: "https://gitdocumentatie.logius.nl/publicatie/fsc/core/2.1.0/", // gebruiken we hier de toekomstige versie 2.1 of huidige 2.0?
+      title: "FSC - Core",
+      authors: ["Eelco Hotting", "Ronald Koster", "Henk van Maanen", "Niels Dequeker", "Edward van Gelderen", "Pim Gaemers"],
+      publisher: "Logius"
+      status: "Vastgesteld",
+    },
+  },
   postProcess: [ generateMermaidFigures ]
 });
