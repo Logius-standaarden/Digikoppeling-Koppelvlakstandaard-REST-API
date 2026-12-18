@@ -63,8 +63,8 @@ De bovengenoemde functionaliteit is vastgelegd in FSC Core en de extensie Loggin
 * [[[FSC-Core]]]
 * [[[FSC-Logging]]]
 
-Voor gevallen waarbij organisaties gebruik willen maken van delegatiefunctionaliteit van FSC, maar zelf niet over FSC-infrastructuur beschikken, is de FSC Signing Service extensie beschikbaar.
-Via een signing service accepteren, weigeren of trekken zij een FSC-contract in na inloggen met een vertrouwde authenticatiedienst, zoals eHerkenning of eIDAS. De signing service ondertekent het contract namens hen. De delegator wordt dan geïdentificeerd met het identificatienummer (van de organisatie) dat de authenticatiedienst levert, zoals beschreven in de extensie. Het gebruik van deze extensie is **optioneel**: een dienstaanbieder is niet verplicht om verzoeken te beoordelen waarin een delegator gebruikmaakt van een signing service.
+Voor gevallen waarbij organisaties gebruik willen maken van delegatiefunctionaliteit van FSC, maar zelf niet over FSC-infrastructuur beschikken, is de [[[FSC-Signing-Service]]] extensie beschikbaar.
+Via een signing service accepteren, weigeren of trekken zij een FSC-contract in na inloggen met een vertrouwde authenticatiedienst, zoals eHerkenning of eIDAS. De signing service ondertekent het contract namens hen. De delegator wordt dan geïdentificeerd met het identificatienummer (van de organisatie) dat de authenticatiedienst levert, zoals beschreven in de extensie. Het gebruik van deze extensie is **optioneel**: een dienstaanbieder is niet verplicht om verzoeken te beoordelen waarin een delegator gebruikmaakt van [[[FSC-Signing-Service]]] of [[[FSC-External-Contract-Reference]]].
 
 #### Vertrouwelijkheid
 
